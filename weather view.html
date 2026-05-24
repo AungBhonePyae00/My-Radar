@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Radar</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <main>
+    <section id="weather-wrapper">
+      <h1>My Radar</h1>
+
+      <div id="weather-search">
+        <input 
+          id="search" 
+          type="text" 
+          placeholder="Search by location" 
+        />
+
+        <input 
+          id="submit" 
+          type="button" 
+          value="Search" 
+          onclick="fetchWeather()" 
+        />
+      </div>
+
+      <!-- Weather results -->
+      <div id="weather-data" style="display: none;"></div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
